@@ -2,7 +2,7 @@
   "descriptionHash": "4A081E30819BA8CB8A981C92E36B0C7B557BF23F38D68B9B01E1EA1B21CF254BEA7F58E1A3F7DCA97794A7B966A1CD4F97DEE3559C4947C134F19E2CEAEDBE27",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.38.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "OpenFdaOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.OpenFda.OpenApiClient",
